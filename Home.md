@@ -10,7 +10,6 @@ Welcome to the RozsDB-Lite wiki!
          *  If the file exists, it is opened.
          *  */
         Database database = RozsDBLite.open(“name_of_database”, Path.of(“path/to/database”));
-    Database database = RozsDBLite.open(“name_of_database”, Path.of(“path/to/database”));
 ```
 
 ## Table.java class
